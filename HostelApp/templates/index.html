@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>🏨 Hostel Management Dashboard</h1>
+
+    <div class="menu">
+        <a href="{{ url_for('add_student') }}">➕ Add Student</a>
+        <a href="{{ url_for('view_students') }}">👨‍🎓 View Students</a>
+        <a href="{{ url_for('add_room') }}">🏠 Add Room</a>
+        <a href="{{ url_for('allocate_room') }}">🛏 Allocate Room</a>
+        <a href="{{ url_for('view_allocations') }}">📋 View Allocations</a>
+    </div>
+</body>
+</html>

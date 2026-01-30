@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fees Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Fees Management</h2>
+
+    <form method="POST">
+        <label>Select Student:</label><br>
+        <select name="student_id" required>
+            <option value="">-- Select Student --</option>
+            {% for s in students %}
+                <option value="{{ s[0] }}">{{ s[1] }}</option>
+            {% endfor %}
+        </select><br><br>
+
+        <input type="number" name="amount" placeholder="Fee Amount" required><br>
+
+        <select name="status" required>
+            <option value="Paid">Paid</option>
+            <option value="Pending">Pending</option>
+        </select><br><br>
+
+        <button type="submit">Save Fees</button>
+        <a href="{{ url_for('index') }}">Back</a>
+    </form>
+
+    <hr>
+
+    <h3>Fee Records</h3>
+    <table border="1">
+        <tr>
+            <th>Student</th>
+            <th>Amount</th>
+            <th>Status</th>
+            <th>Payment Date</th>
+        </tr>
+
+        {% for f in fees %}
+        <tr>
+            <td>{{ f[0] }}</td>
+            <td>{{ f[1] }}</td>
+            <td>{{ f[2] }}</td>
+            <td>{{ f[3] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

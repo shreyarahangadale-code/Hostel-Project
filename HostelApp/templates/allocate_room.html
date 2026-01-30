@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Allocate Room</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Allocate Room</h2>
+
+    <form method="POST">
+        <label>Select Student:</label><br>
+        <select name="student_id" required>
+            <option value="">-- Select Student --</option>
+            {% for s in students %}
+                <option value="{{ s[0] }}">{{ s[1] }}</option>
+            {% endfor %}
+        </select><br><br>
+
+        <label>Select Room:</label><br>
+        <select name="room_id" required>
+            <option value="">-- Select Room --</option>
+            {% for r in rooms %}
+                <option value="{{ r[0] }}">{{ r[1] }}</option>
+            {% endfor %}
+        </select><br><br>
+
+        <button type="submit">Allocate</button>
+        <a href="{{ url_for('index') }}">Back</a>
+    </form>
+</body>
+</html>

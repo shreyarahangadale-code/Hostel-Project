@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f6ff;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #2c3e50;
+}
+
+.menu a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 20px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.menu a:hover {
+    background: #2c80b4;
+}
+
+form input, form textarea, form select {
+    width: 300px;
+    padding: 8px;
+    margin: 6px 0;
+}
+
+button {
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+table {
+    background: white;
+    border-collapse: collapse;
+    width: 90%;
+}
+
+th {
+    background: #3498db;
+    color: white;
+}
+
+td, th {
+    padding: 8px;
+    text-align: center;
+}
